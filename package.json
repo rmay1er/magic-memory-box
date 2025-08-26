@@ -1,7 +1,7 @@
 {
   "name": "@magic-memory-box",
   "module": "index.ts",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "A library for storing and retrieving memories using AI and Redis.",
   "type": "module",
   "scripts": {
