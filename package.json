@@ -1,11 +1,24 @@
 {
   "name": "@rmay1er/magic-memory-box",
-  "version": "1.0.0",
+  "version": "1.0.101",
   "description": "A lightweight memory management library for AI conversation systems with persistent context storage",
   "main": "dist/index.js",
   "module": "dist/index.js",
   "types": "dist/index.d.ts",
   "type": "module",
+  "author": "Ruslan Mayer",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rmay1er/magic-memory-box.git"
+  },
+  "homepage": "https://github.com/rmay1er/magic-memory-box#readme",
+  "bugs": {
+    "url": "https://github.com/rmay1er/magic-memory-box/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "files": [
     "dist",
     "README.md"
@@ -23,19 +36,6 @@
     "redis",
     "cache"
   ],
-  "author": "Ruslan Mayer",
-  "license": "MIT",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/rmay1er/magic-memory-box.git"
-  },
-  "homepage": "https://github.com/rmay1er/magic-memory-box#readme",
-  "bugs": {
-    "url": "https://github.com/rmay1er/magic-memory-box/issues"
-  },
-  "engines": {
-    "node": ">=18.0.0"
-  },
   "devDependencies": {
     "@types/bun": "latest",
     "typescript": "^5.0.0"

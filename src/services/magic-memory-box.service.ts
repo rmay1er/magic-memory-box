@@ -38,7 +38,7 @@ export class MagicMemoryBox implements IMagicMemoryBox {
       this.config?.expireTime || 3600,
     );
     const data = await this.memoryProvider.get(message.username);
-    console.log("MemoryBox data:", JSON.parse(data!).length);
+    // console.log("MemoryBox data:", JSON.parse(data!).length);
     return JSON.parse(data!) as ModelMessage[];
   }
   public async talk(username: string, text: string) {

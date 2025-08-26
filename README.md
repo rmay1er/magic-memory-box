@@ -14,18 +14,14 @@ A lightweight, flexible memory management library for AI conversation systems th
 ## Installation
 
 ```bash
-npm install @magic-memory-box
-
-# Or install directly from GitHub:
+# Install directly from GitHub:
 npm install github:rmay1er/magic-memory-box
 ```
 
 ## Quick Start
 
 ```typescript
-import { MagicMemoryBox, InMemoryCache } from '@magic-memory-box';
-// or if installed from GitHub:
-// import { MagicMemoryBox, InMemoryCache } from 'magic-memory-box';
+import { MagicMemoryBox, InMemoryCache } from '@rmay1er/magic-memory-box';
 import { generateText } from 'ai';
 import { openai } from '@ai-sdk/openai';
 
