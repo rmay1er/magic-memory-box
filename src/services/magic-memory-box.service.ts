@@ -2,8 +2,13 @@ import type { ModelMessage } from "ai";
 import type { TMagicBoxReq } from "../types/TMagicBoxRequest";
 import type { TMemoryProvider } from "../types/TMemoryProvider";
 import type { TMemoryProviderConfig } from "../types/TMemoryProviderConfig";
+import type { IMagicMemoryBox } from "../types/IMagicMemoryBox";
 
-export class MagicMemoryBox {
+/**
+ * MagicMemoryBox class that interacts with a memory provider to store and retrieve messages.
+ * It supports adding messages, conversing as a user, and remembering messages as an assistant.
+ */
+export class MagicMemoryBox implements IMagicMemoryBox {
   private memoryProvider: TMemoryProvider;
   private config?: TMemoryProviderConfig;
   constructor(provider: TMemoryProvider, config?: TMemoryProviderConfig) {
@@ -37,11 +42,10 @@ export class MagicMemoryBox {
     return JSON.parse(data!) as ModelMessage[];
   }
   public async talk(username: string, text: string) {
-    const messages = await this.add({ username, role: "user", content: text });
-    return messages;
+    return this.add({ username, role: "user", content: text });
   }
 
-  public remember(username: string, text: string) {
+  public async remember(username: string, text: string) {
     return this.add({ username, role: "assistant", content: text });
   }
 }

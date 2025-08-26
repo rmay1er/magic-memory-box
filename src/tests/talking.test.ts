@@ -1,10 +1,9 @@
-import { MagicMemoryBox } from "../services/magic-memory-box.service";
+import { MagicMemoryBox, InMemoryCache } from "../../dist/index";
 import { generateText } from "ai";
 import { openai } from "@ai-sdk/openai";
-import { InMemoryCache } from "../services/in-memory-cache.service";
 import { Redis } from "ioredis";
 
-const chache = new Redis();
+const chache = new InMemoryCache();
 const memoryBox = new MagicMemoryBox(chache, {
   contextLengthSize: 5,
   expireTime: 100,
@@ -38,3 +37,5 @@ export async function start() {
 process.on("SIGINT", shutdown);
 process.on("SIGTERM", shutdown);
 process.on("SIGHUP", shutdown);
+
+start();

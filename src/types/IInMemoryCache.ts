@@ -11,7 +11,7 @@ export interface IInMemoryCache {
   get(key: string): Promise<string | null>;
 
   /**
-   * Stores a value in the cache with a specified key and expiration time.
+   * It stores a value in the cache with a specified key and expiration time.
    * @param key - The key to associate with the value.
    * @param value - The value to store in the cache.
    * @param mode - The mode of the cache operation (currently unused).

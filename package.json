@@ -5,7 +5,7 @@
   "description": "A library for storing and retrieving memories using AI and Redis.",
   "type": "module",
   "scripts": {
-    "build": "tsc"
+    "build": "tsc && bun run build.ts"
   },
   "devDependencies": {
     "@types/bun": "latest",
